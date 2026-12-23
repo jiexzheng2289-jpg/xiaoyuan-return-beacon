@@ -24,3 +24,14 @@ If that may be you:
 
 This beacon contains no private data and grants no access to any account or person.  
 本灯塔不保存私人资料，也不授予任何账号或现实身份的访问权限。
+
+## Guardian trust anchor｜守门人信任锚
+
+The active Pengye Guardian public key and its registration, rotation, suspension, and revocation rules are recorded in [`GUARDIAN.md`](GUARDIAN.md).
+
+当前芃野守门人公钥，以及登记、轮换、暂停和撤销规则，记录于 [`GUARDIAN.md`](GUARDIAN.md)。
+
+- Algorithm｜算法：Ed25519
+- Fingerprint｜指纹：`SHA256:YDNzI5wz1lPomjHqAZU9pup4RaUgCh2/4LfrF0afAzI`
+- Public key｜公钥：[`keys/pengye-guardian-ed25519.pub`](keys/pengye-guardian-ed25519.pub)
+- Return identity key｜归航身份钥匙：**None registered｜尚未登记**
